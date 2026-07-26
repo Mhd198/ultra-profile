@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/ultra-profile/static/css/main.8668b76f.css",
+    "main.js": "/ultra-profile/static/js/main.9a668c9d.js",
+    "static/js/453.5ba93391.chunk.js": "/ultra-profile/static/js/453.5ba93391.chunk.js",
+    "index.html": "/ultra-profile/index.html",
+    "main.8668b76f.css.map": "/ultra-profile/static/css/main.8668b76f.css.map",
+    "main.9a668c9d.js.map": "/ultra-profile/static/js/main.9a668c9d.js.map",
+    "453.5ba93391.chunk.js.map": "/ultra-profile/static/js/453.5ba93391.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8668b76f.css",
+    "static/js/main.9a668c9d.js"
+  ]
+}
